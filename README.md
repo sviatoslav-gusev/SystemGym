@@ -2,14 +2,15 @@
 
 Учебный демо-репозиторий системного аналитика к лекции №15. Здесь собраны единая база знаний проекта (`docs/`), схемы архитектуры и связка с трекером задач в **GitHub Projects**.
 
+* **Правила итоговой аттестации (диплом и тест):** [diploma/README.md](./diploma/README.md)
+
 ## Быстрая навигация
 
 * **База знаний:** [docs/README.md](./docs/README.md)
 * **Архитектура системы:** [docs/architecture/README.md](./docs/architecture/README.md)
-* **Пример спецификации:** [Интеграция с турникетами](./docs/architecture/turnstile.md)
+* **База данных:** [docs/database/README.md](./docs/database/README.md)
 * **Трекер задач (доска):** [GitHub Projects — SystemGym](https://github.com/users/sviatoslav-gusev/projects/5)
 * **Список всех задач:** [Issues](https://github.com/sviatoslav-gusev/SystemGym/issues)
-* **Итоговая аттестация (диплом и тест):** [diploma/README.md](./diploma/README.md)
 
 ## Структура репозитория
 
@@ -22,6 +23,9 @@
 │   │   ├── README.md
 │   │   └── turnstile.md
 │   ├── api/           (планируется)
+│   ├── database/
+│   │   ├── README.md
+│   │   └── er-diagram.md
 │   ├── features/      (планируется)
 │   ├── mappings/      (планируется)
 │   ├── solutions/     (планируется)
