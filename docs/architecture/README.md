@@ -7,7 +7,7 @@
 | **Статус** | `Approved` |
 | **Владелец раздела** | Системный аналитик (`@sviatoslav-gusev`) |
 | **Обновлено** | 2026-12-24 |
-| **Доска проекта** | [GitHub Projects — TurboGym](https://github.com/users/sviatoslav-gusev/projects/<N>) |
+| **Доска проекта** | [GitHub Projects — SystemGym](https://github.com/users/sviatoslav-gusev/projects/5) |
 
 В этом разделе собрана верхнеуровневая архитектура платформы фитнес-клуба: основные сервисы, интеграции с внешними системами и оборудованием, а также хранилища данных.
 
@@ -28,7 +28,7 @@ flowchart LR
 
     subgraph Backend["Backend API"]
         BS["booking-service<br/>(расписание, брони)"]
-        AS["access-service<br/>(проход и QR/NFC)"]
+        AS["access-service<br/>(проход и QR)"]
         PS["billing-service<br/>(абонементы, оплаты)"]
     end
 
