@@ -85,7 +85,7 @@ erDiagram
         bigint client_id FK
         varchar turnstile_id
         varchar direction "in, out"
-        varchar credential_type "qr, nfc"
+        varchar credential_type "qr"
         boolean allow
         varchar deny_reason
         timestamptz event_time
