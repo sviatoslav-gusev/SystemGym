@@ -8,9 +8,10 @@
 
 | Папка | Что хранится внутри | Статус |
 | :--- | :--- | :---: |
-| [architecture/](./architecture/README.md) | Общая схема системы, ER-диаграммы, интеграции (включая [СКУД](./architecture/turnstile.md)) | `Active` |
+| [architecture/](./architecture/README.md) | Общая схема системы, интеграции (включая [СКУД](./architecture/turnstile.md)) | `Active` |
 | `api/` | Спецификации OpenAPI / Swagger и примеры запросов | `Planned` |
 | `features/` | Требования и ТЗ на отдельные фичи (например, отмена бронирования) | `Planned` |
+| [database/](./database/README.md) | Описание БД системы, ER-диаграммы | `Active` |
 | `mappings/` | S2T-маппинги и описание витрин данных | `Planned` |
 | `solutions/` | Короткие записи архитектурных решений | `Planned` |
 | `meetings/` | Протоколы встреч и зафиксированные договорённости | `Planned` |
