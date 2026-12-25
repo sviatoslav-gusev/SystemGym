@@ -9,8 +9,8 @@
 | **Дата встречи** | `2026-12-25` |
 | **Формат** | Онлайн, 45 мин |
 | **Участники** | СА, Product Owner, управляющий и старший администратор «ПетроСпорт» |
-| **Родительская задача** | [#2 User Stories With Clients](https://github.com/sviatoslav-gusev/<репо>/issues/2) |
-| **Задача встречи** | [#4 Meeting with client PetroSport](https://github.com/sviatoslav-gusev/<репо>/issues/4) |
+| **Родительская задача** | [#2 User Stories With Clients](https://github.com/sviatoslav-gusev/SystemGym/issues/2) |
+| **Задача встречи** | [#4 Meeting with client PetroSport](https://github.com/sviatoslav-gusev/SystemGym/issues/4) |
 | **Связанные документы** | [turnstile.md](../architecture/turnstile.md), [er-diagram.md](../database/er-diagram.md) |
 | **Доска проекта** | [GitHub Projects — SystemGym](https://github.com/users/sviatoslav-gusev/projects/5) |
 
