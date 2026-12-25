@@ -6,13 +6,13 @@
 | :--- | :--- |
 | **Статус** | `Draft` |
 | **Автор** | `@sviatoslav-gusev` |
-| **Обновлено** | 2026-12-24 |
+| **Обновлено** | 2026-12-26 |
 | **Сервис-владелец** | `access-service` |
-| **Связанные задачи** | [#1 Compose User Stories](https://github.com/sviatoslav-gusev/<репо>/issues/1), [#3 Meeting with client TurboGym](https://github.com/sviatoslav-gusev/<репо>/issues/3) |
+| **Связанные задачи** | [#1 Compose User Stories](https://github.com/sviatoslav-gusev/SystemGym/issues/1), [#3 Meeting with client TurboGym](https://github.com/sviatoslav-gusev/SystemGym/issues/3) |
 
 ## 1. Контекст и цель
 
-Документ описывает взаимодействие мобильного приложения и бэкенда **TurboGym** с системой контроля и управления доступом (СКУД) на входе в клуб.
+Документ описывает взаимодействие мобильного приложения и бэкенда **SystemGym** с системой контроля и управления доступом (СКУД) на входе в клуб.
 
 **Цель:** автоматизировать проход клиентов и тренеров по динамическому QR-коду или NFC-пропуску, снизив нагрузку на ресепшен и исключив передачу абонемента третьим лицам.
 
